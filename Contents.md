@@ -7,7 +7,7 @@
   * [Merge sort] (../blob/master/Sorting/MergeSort.cpp)
   * [Quicksort] (../blob/master/Sorting/QuickSort.cpp)
 * Number theory
-  * [Nth Fibonacci number](../blob/master/NumberThoery/Fibonacci.cpp)
+  * [Nth Fibonacci number](../blob/master/NumberTheory/Fibonacci.cpp)
 * Maximum sum contiguous subarray
   * [Kadane's algorithm] (../blob/master/MaximumSubarray/Kadane.cpp)
 * Backtracking
