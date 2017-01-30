@@ -6,5 +6,9 @@
   * [Selection sort] (../blob/master/Sorting/SelectionSort.cpp)
   * [Merge sort] (../blob/master/Sorting/MergeSort.cpp)
   * [Quicksort] (../blob/master/Sorting/QuickSort.cpp)
+* Number theory
+  * [Nth Fibonacci number](../blob/master/NumberThoery/Fibonacci.cpp)
+* Maximum sum contiguous subarray
+  * [Kadane's algorithm] (../blob/master/MaximumSubarray/Kadane.cpp)
 * Backtracking
   * [N-Queens] (../blob/master/Backtracking/N-Queens.cpp)
