@@ -6,6 +6,7 @@
   * [Selection sort] (../blob/master/Sorting/SelectionSort.cpp)
   * [Merge sort] (../blob/master/Sorting/MergeSort.cpp)
   * [Quicksort] (../blob/master/Sorting/QuickSort.cpp)
+  * [Counting sort (stable)] (../blob/master/Sorting/CountingSort.cpp)
 * Number theory
   * [Nth Fibonacci number](../blob/master/NumberTheory/Fibonacci.cpp)
 * Maximum sum contiguous subarray
