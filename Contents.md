@@ -3,6 +3,7 @@
 * Maximum sum contiguous subarray
   * [Kadane's algorithm] (../blob/master/MaximumSubarray/Kadane.cpp)
 * Number theory
+  * [Sieve of Eratosthenes (simple)] (../blob/master/NumberTheory/SimpleSieve.cpp)
   * [Nth Fibonacci number](../blob/master/NumberTheory/Fibonacci.cpp)
 * Searching
   * [Binary search] (../blob/master/Searching/BinarySearch.cpp)
