@@ -15,3 +15,7 @@
   * [Merge sort] (../blob/master/Sorting/MergeSort.cpp)
   * [Quicksort] (../blob/master/Sorting/QuickSort.cpp)
   * [Selection sort] (../blob/master/Sorting/SelectionSort.cpp)
+* String
+  * [Longest common subsequence] (../blob/master/String/LCS.cpp)
+  * Searching
+    * [Knuth-Morris-Pratt] (../blob/master/String/Searching/KMP.cpp)
