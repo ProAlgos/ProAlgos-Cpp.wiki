@@ -5,7 +5,7 @@
 * Number theory
   * [Nth Fibonacci number](../blob/master/NumberTheory/Fibonacci.cpp)
   * Prime numbers
-    * [Sieve of Eratosthenes (simple)] (../blob/master/NumberTheory/SimpleSieve.cpp)
+    * [Sieve of Eratosthenes (simple)](../blob/master/NumberTheory/SimpleSieve.cpp)
 * Searching
   * [Binary search](../blob/master/Searching/BinarySearch.cpp)
 * Sorting
