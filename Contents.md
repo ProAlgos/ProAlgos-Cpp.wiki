@@ -1,3 +1,5 @@
+## Algorithms
+
 * Backtracking
   * [N-Queens](../blob/master/Backtracking/N-Queens.cpp)
 * Maximum sum contiguous subarray
