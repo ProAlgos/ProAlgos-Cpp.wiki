@@ -23,3 +23,6 @@
   * [Longest common subsequence](../blob/master/String/LCS.cpp)
   * Searching
     * [Knuth-Morris-Pratt](../blob/master/String/Searching/KMP.cpp)
+
+## Data structures
+* [Disjoint-set](../blob/master/DataStructures/DisjointSet)
