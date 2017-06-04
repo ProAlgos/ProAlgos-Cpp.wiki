@@ -19,6 +19,7 @@
   * [Merge sort](../blob/master/Sorting/MergeSort.cpp)
   * [Quick sort](../blob/master/Sorting/QuickSort.cpp)
   * [Selection sort](../blob/master/Sorting/SelectionSort.cpp)
+  * [Shell sort](../blob/master/Sorting/ShellSort.cpp)
 * String
   * [Longest common subsequence](../blob/master/String/LCS.cpp)
   * Searching
