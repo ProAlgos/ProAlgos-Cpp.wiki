@@ -5,8 +5,10 @@
 * Maximum sum contiguous subarray
   * [Kadane's algorithm](../blob/master/MaximumSubarray/Kadane.cpp)
 * Number theory
+  * [Binomial coefficient](../blob/master/NumberTheory/BinomialCoefficient.cpp)
   * [Euclid's algorithm](../blob/master/NumberTheory/GCD.cpp) (GCD of two numbers)
   * [Nth Fibonacci number](../blob/master/NumberTheory/Fibonacci.cpp)
+  * [Perfect number](../blob/master/NumberTheory/PerfectNumber.cpp)
   * Prime numbers
     * [Sieve of Eratosthenes (simple)](../blob/master/NumberTheory/SimpleSieve.cpp)
 * Searching
