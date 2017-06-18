@@ -6,7 +6,9 @@
   * [Kadane's algorithm](../blob/master/MaximumSubarray/Kadane.cpp)
 * Number theory
   * [Binomial coefficient](../blob/master/NumberTheory/BinomialCoefficient.cpp)
-  * [Euclid's algorithm](../blob/master/NumberTheory/GCD.cpp) (GCD of two numbers)
+  * Euclidean algorithms
+    * [GCD](../blob/master/NumberTheory/GCD.cpp)
+    * [Extended Euclidean algorithm](../blob/master/NumberTheory/ExtendedEuclid.cpp) (Bézout coefficients and GCD)
   * [Nth Fibonacci number](../blob/master/NumberTheory/Fibonacci.cpp)
   * [Perfect number](../blob/master/NumberTheory/PerfectNumber.cpp)
   * Prime numbers
